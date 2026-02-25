@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F3E5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PAN &amp; Pincode Validation"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#6A1B9A"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/et_pan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter PAN Card Number"
+        android:inputType="textCapCharacters"
+        android:maxLength="10"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/et_pincode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter 6-digit Pincode"
+        android:inputType="number"
+        android:maxLength="6"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btn_validate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Validate"
+        android:backgroundTint="#8E24AA"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
